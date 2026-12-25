@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sustainable Youth & Civic Development (SYCD) – Empowering youth and strengthening communities.">
+  <title>SYCD | Sustainable Youth & Civic Development</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #183044;
+      line-height: 1.7;
+      background: #fff;
+    }
+    :root {
+      --navy: #102f50;
+      --blue: #1768a5;
+      --green: #15966b;
+      --light: #f2f7fa;
+    }
+    a { text-decoration: none; }
+    .topbar {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+      padding: 8px;
+      font-size: 13px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 7%;
+      background: white;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 12px #00000012;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--navy);
+    }
+    .logo {
+      width: 48px;
+      height: 48px;
+      background: var(--green);
+      color: white;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-weight: bold;
+      font-size: 20px;
+    }
+    .brand strong { font-size: 20px; }
+    .brand small { display: block; font-size: 10px; }
+    nav { display: flex; gap: 23px; align-items: center; }
+    nav a { color: var(--navy); font-size: 14px; font-weight: 600; }
+    nav a:hover { color: var(--green); }
+    .contact-btn {
+      background: var(--green);
+      color: white;
+      padding: 11px 20px;
+      border-radius: 5px;
+    }
+    .hero {
+      min-height: 550px;
+      display: flex;
+      align-items: center;
+      padding: 75px 8%;
+      color: white;
+      background:
+        linear-gradient(90deg, #102f50ee, #102f5080),
+        url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1800&q=85') center/cover;
+    }
+    .hero-content { max-width: 720px; }
+    .eyebrow {
+      color: #8de0b8;
+      font-weight: bold;
+      letter-spacing: 2px;
+      font-size: 13px;
+    }
+    h1 {
+      font-size: clamp(36px, 5vw, 58px);
+      line-height: 1.15;
+      margin: 20px 0;
+    }
+    .hero p { font-size: 18px; max-width: 620px; color: #e4edf5; }
+    .hero-buttons { display: flex; gap: 15px; margin-top: 30px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 13px 24px;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    .btn-green { background: var(--green); color: white; }
+    .btn-white { border: 1px solid white; color: white; }
+    section { padding: 75px 8%; }
+    .section-heading { text-align: center; margin-bottom: 40px; }
+    .section-heading span { color: var(--green); font-weight: bold; font-size: 13px; letter-spacing: 2px; }
+    h2 { font-size: 34px; color: var(--navy); margin: 8px 0; }
+    .section-heading p { color: #647789; }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 45px;
+      align-items: center;
+    }
+    .about-grid img { width: 100%; border-radius: 12px; }
+    .about-text p { margin: 15px 0; color: #5d7080; }
+    .focus { background: var(--light); }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .card {
+      background: white;
+      padding: 30px 24px;
+      border-radius: 10px;
+      box-shadow: 0 5px 25px #102f5010;
+      border-bottom: 3px solid var(--green);
+    }
+    .card .symbol { font-size: 32px; }
+    .card h3 { color: var(--navy); margin: 13px 0; }
+    .card p { color: #647789; font-size: 14px; }
+    .impact {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+    }
+    .impact h2 { color: white; }
+    .impact p { color: #d3e2ed; }
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      margin-top: 35px;
+    }
+    .impact-item strong { display: block; font-size: 27px; color: #8de0b8; }
+    .impact-item span { font-size: 14px; }
+    .cta {
+      text-align: center;
+      background: #eaf5f1;
+    }
+    .cta p { margin: 12px 0 25px; color: #647789; }
+    footer {
+      background: #0b2239;
+      color: white;
+      padding: 45px 8% 20px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 35px;
+    }
+    footer h3 { margin-bottom: 15px; }
+    footer p, footer a { color: #c3d2df; font-size: 14px; }
+    footer a { display: block; margin: 7px 0; }
+    .copyright {
+      border-top: 1px solid #ffffff25;
+      margin-top: 35px;
+      padding-top: 18px;
+      text-align: center;
+      font-size: 12px;
+      color: #b6c8d8;
+    }
+    @media(max-width: 800px) {
+      header { flex-wrap: wrap; gap: 15px; }
+      nav { width: 100%; overflow-x: auto; gap: 17px; padding: 5px 0; }
+      nav a { white-space: nowrap; }
+      .about-grid, .footer-grid { grid-template-columns: 1fr; }
+      .cards { grid-template-columns: 1fr; }
+      .impact-grid { grid-template-columns: 1fr; }
+      .hero { min-height: 480px; }
+      section { padding: 55px 6%; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="topbar">
+  Sustainable Youth & Civic Development | Somaliland
+</div>
+
+<header>
+  <a class="brand" href="#home">
+    <div class="logo">SYCD</div>
+    <div>
+      <strong>SYCD</strong>
+      <small>SUSTAINABLE YOUTH & CIVIC DEVELOPMENT</small>
+    </div>
+  </a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#programs">Our Focus</a>
+    <a href="#impact">Our Impact</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="eyebrow">WELCOME TO SYCD</div>
+      <h1>Empowering Youth.<br>Strengthening Communities.</h1>
+      <p>
+        Building a sustainable future through youth empowerment,
+        civic engagement and community development.
+      </p>
+      <div class="hero-buttons">
+        <a href="#about" class="btn btn-green">Discover SYCD</a>
+        <a href="#programs" class="btn btn-white">Explore Our Focus</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about-grid">
+      <div class="about-text">
+        <div class="eyebrow">WHO WE ARE</div>
+        <h2>About SYCD</h2>
+        <p>
+          Sustainable Youth & Civic Development (SYCD) is a
+          youth and community development organization committed
+          to supporting sustainable development and meaningful
+          civic participation.
+        </p>
+        <p>
+          We believe that empowered young people and active
+          communities are essential to building an inclusive,
+          peaceful and sustainable society.
+        </p>
+        <a href="#contact" class="btn btn-green">Connect With Us</a>
+      </div>
+      <img
+        src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=85"
+        alt="Young people working together">
+    </div>
+  </section>
+
+  <section class="focus" id="programs">
+    <div class="section-heading">
+      <span>WHAT WE FOCUS ON</span>
+      <h2>Our Areas of Focus</h2>
+      <p>Creating opportunities for people and communities to thrive.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="symbol">🎓</div>
+        <h3>Youth Empowerment</h3>
+        <p>Supporting young people through opportunities,
+        skills development and leadership.</p>
+      </article>
+      <article class="card">
+        <div class="symbol">🤝</div>
+        <h3>Civic Engagement</h3>
+        <p>Encouraging meaningful participation,
+        citizenship and community involvement.</p>
+      </article>
+      <article class="card">
+        <div class="symbol">🌱</div>
+        <h3>Sustainable Development</h3>
+        <p>Promoting inclusive development and stronger,
+        more resilient communities.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="impact" id="impact">
+    <div class="eyebrow">OUR COMMITMENT</div>
+    <h2>Building a Better Future Together</h2>
+    <p>Working towards empowered youth and sustainable communities.</p>
+    <div class="impact-grid">
+      <div class="impact-item">
+        <strong>Youth</strong>
+        <span>Empowerment</span>
+      </div>
+      <div class="impact-item">
+        <strong>Community</strong>
+        <span>Participation</span>
+      </div>
+      <div class="impact-item">
+        <strong>Sustainability</strong>
+        <span>Development</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <div class="eyebrow">GET INVOLVED</div>
+    <h2>Let's Build the Future Together</h2>
+    <p>Connect with SYCD to learn more about our work and opportunities to collaborate.</p>
+    <a href="mailto:info@sycd.org" class="btn btn-green">Contact SYCD</a>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <h3>SYCD</h3>
+      <p>Sustainable Youth & Civic Development.<br>
+      Empowering youth and strengthening communities.</p>
+    </div>
+    <div>
+      <h3>Quick Links</h3>
+      <a href="#about">About Us</a>
+      <a href="#programs">Our Focus</a>
+      <a href="#impact">Our Commitment</a>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <a href="mailto:info@sycd.org">info@sycd.org</a>
+      <p>Somaliland</p>
+    </div>
+  </div>
+  <div class="copyright">
+    © 2026 Sustainable Youth & Civic Development (SYCD). All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>Create SYCD official homepage
+Create SYCD official homepage
+
